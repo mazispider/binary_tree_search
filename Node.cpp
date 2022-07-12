@@ -1,4 +1,5 @@
 #include "Node.h"
+#include <algorithm>
 
 Node::Node(int value):val(value)
 {
@@ -42,6 +43,11 @@ bool Node::find(int value)
 int Node::size(void)
 {
 	return (left != nullptr ?  left->size() : 0) + (right != nullptr ? right->size() : 0) + 1;
+}
+
+int Node::maxDepth(void)
+{
+	return 1 + std::max((left != nullptr ? left->maxDepth() : 0), right != nullptr ? right->maxDepth() : 0);
 }
 
 Node::~Node()

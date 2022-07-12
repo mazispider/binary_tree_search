@@ -11,6 +11,7 @@ class Node
 		void insert(int value);
 		bool find(int value);
 		int size(void);
+		int maxDepth(void);
 		~Node();
 };
 
