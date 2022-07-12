@@ -10,11 +10,11 @@ int main() {
 	std::uniform_int_distribution<int> dist(-1000000, 1000000);
 	int r_temp;
 
-	//for (int i = 0; i < 2000000; i++) {
-	//	r_temp = dist(rnd);
-	//	//std::cout << "insert " << r_temp << "\n";
-	//	root->insert(r_temp);
-	//}
+	for (int i = 0; i < 2000000; i++) {
+		r_temp = dist(rnd);
+		//std::cout << "insert " << r_temp << "\n";
+		root->insert(r_temp);
+	}
 
 	root->insert(15);
 	root->insert(14);
